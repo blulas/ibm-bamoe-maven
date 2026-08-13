@@ -1,5 +1,5 @@
 # IBM Business Automation Manager Open Editions (IBM BAMOE) - Maven Accelerators
-This repository contains custom [**Maven Accelerators**](https://www.ibm.com/docs/en/ibamoe/9.3.x?topic=started-initial-business-service-project-setup) for creating decision and process services based on [**IBM Business Automation Manager Open Edition**](https://www.ibm.com/docs/en/ibamoe/9.3.x).
+This repository contains custom [**Maven Accelerators**](https://www.ibm.com/docs/en/ibamoe/9.5.x?topic=started-initial-business-service-project-setup) for creating decision and process services based on [**IBM Business Automation Manager Open Edition**](https://www.ibm.com/docs/en/ibamoe/9.5.x).
 
 ## Overview
 Accelerators are Git repositories that contain a Maven skeleton of an application and that are used to convert a working directory with your .dmn and .bpmn files into a fully functional application that can be built and deployed. In addition they can be used to store configurations that are common to all new Business Service projects within an organization, making them available in BAMOE Canvas for all users in your organization.
@@ -37,7 +37,7 @@ The `KIE_SANDBOX_ACCELERATORS` environment variable, which accepts an array of A
       "name": "Quarkus (DMN)",
       "iconUrl": "images/quarkus-logo.png",
       "gitRepositoryUrl": "https://github.com/IBM/bamoe-canvas-quarkus-accelerator",
-      "gitRepositoryGitRef": "9.3.1-ibm-0006-quarkus-dmn",
+      "gitRepositoryGitRef": "9.5.1-ibm-0002-quarkus-dmn",
       "dmnDestinationFolder": "src/main/resources/dmn",
       "bpmnDestinationFolder": "src/main/resources/bpmn",
       "otherFilesDestinationFolder": "src/main/resources/others",
@@ -48,7 +48,7 @@ The `KIE_SANDBOX_ACCELERATORS` environment variable, which accepts an array of A
       "name": "Quarkus (Full)",
       "iconUrl": "images/quarkus-logo.png",
       "gitRepositoryUrl": "https://github.com/IBM/bamoe-canvas-quarkus-accelerator",
-      "gitRepositoryGitRef": "9.3.1-ibm-0006-quarkus-full",
+      "gitRepositoryGitRef": "9.5.1-ibm-0002-quarkus-full",
       "dmnDestinationFolder": "src/main/resources/dmn",
       "bpmnDestinationFolder": "src/main/resources/bpmn",
       "otherFilesDestinationFolder": "src/main/resources/others",
@@ -59,7 +59,7 @@ The `KIE_SANDBOX_ACCELERATORS` environment variable, which accepts an array of A
       "name": "Spring Boot (DMN)",
       "iconUrl": "images/springboot-logo.png",
       "gitRepositoryUrl": "https://github.com/IBM/bamoe-canvas-quarkus-accelerator",
-      "gitRepositoryGitRef": "9.3.1-ibm-0006-spring-boot-dmn",
+      "gitRepositoryGitRef": "9.5.1-ibm-0002-spring-boot-dmn",
       "dmnDestinationFolder": "src/main/resources/dmn",
       "bpmnDestinationFolder": "src/main/resources/bpmn",
       "otherFilesDestinationFolder": "src/main/resources/others",
@@ -70,7 +70,7 @@ The `KIE_SANDBOX_ACCELERATORS` environment variable, which accepts an array of A
       "name": "Spring Boot (Full)",
       "iconUrl": "images/springboot-logo.png",
       "gitRepositoryUrl": "https://github.com/IBM/bamoe-canvas-quarkus-accelerator",
-      "gitRepositoryGitRef": "9.3.1-ibm-0006-spring-boot-full",
+      "gitRepositoryGitRef": "9.5.1-ibm-0002-spring-boot-full",
       "dmnDestinationFolder": "src/main/resources/dmn",
       "bpmnDestinationFolder": "src/main/resources/bpmn",
       "otherFilesDestinationFolder": "src/main/resources/others",

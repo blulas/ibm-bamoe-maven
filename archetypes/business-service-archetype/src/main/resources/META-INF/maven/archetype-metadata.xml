@@ -234,7 +234,7 @@
 		</requiredProperty>
 
 		<requiredProperty key="bamoeVersion">
-			<defaultValue>9.3.1-ibm-0006</defaultValue>
+			<defaultValue>9.5.1-ibm-0002</defaultValue>
 		</requiredProperty>
 
 		<!-- BAMOE Runtimes -->
@@ -252,7 +252,7 @@
 		</requiredProperty>
 
 		<requiredProperty key="quarkusRuntimeVersion">
-			<defaultValue>3.20.2.2</defaultValue>
+			<defaultValue>3.27.5.1</defaultValue>
 		</requiredProperty>
 
 		<!-- Spring Boot Runtime -->
@@ -265,7 +265,7 @@
 		</requiredProperty>
 
 		<requiredProperty key="sbRuntimeVersion">
-			<defaultValue>3.4.9</defaultValue>
+			<defaultValue>4.1.0</defaultValue>
 		</requiredProperty>
 
 		<!-- Sharable Fact Model -->
@@ -361,11 +361,11 @@
 		</requiredProperty>
 
 		<requiredProperty key="prodDataSourceUrl">
-			<defaultValue>jdbc:postgresql://postgres.bamoe-v931-infrastructure:5432/bamoe</defaultValue>
+			<defaultValue>jdbc:postgresql://postgres.bamoe-v951-infrastructure:5432/bamoe</defaultValue>
 		</requiredProperty>
 
 		<requiredProperty key="prodDataSourceReactiveUrl">
-			<defaultValue>jdbc:postgresql://postgres.bamoe-v931-infrastructure:5432/bamoe</defaultValue>
+			<defaultValue>jdbc:postgresql://postgres.bamoe-v951-infrastructure:5432/bamoe</defaultValue>
 		</requiredProperty>
 
 		<!-- Security -->

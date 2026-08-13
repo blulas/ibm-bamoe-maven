@@ -4,7 +4,7 @@
 
 	<groupId>com.ibm.bamoe.maven</groupId>
 	<artifactId>bamoe-maven</artifactId>
-	<version>9.3.1-ibm-0006</version>
+	<version>9.5.1-ibm-0002</version>
 	<packaging>pom</packaging>
 
 	<modules>

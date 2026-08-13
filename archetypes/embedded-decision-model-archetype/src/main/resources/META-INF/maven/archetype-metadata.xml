@@ -108,7 +108,7 @@
 		</requiredProperty>
 
 		<requiredProperty key="bamoeVersion">
-			<defaultValue>9.3.1-ibm-0006</defaultValue>
+			<defaultValue>9.5.1-ibm-0002</defaultValue>
 		</requiredProperty>
 
 		<!-- Project Level -->
